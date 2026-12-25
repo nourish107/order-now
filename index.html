@@ -62,7 +62,7 @@ dialog .big{width:60%;margin:8px auto}dialog ul{margin:10px 0 12px 20px}
 #burger{display:grid}#links{display:none;position:absolute;top:60px;left:0;right:0;background:var(--berry);flex-direction:column;padding:20px}#links.open{display:flex}nav>.btn{padding:5px 10px}
 .cards{grid-template-columns:1fr}.card{flex-direction:row;padding:12px;align-items:center}.card>button{width:96px;flex:none}.card .plate{font-size:.6rem;border-width:3px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
-.ing{align-self:flex-start;text-decoration:underline;color:var(--red);font-size:.85rem}#drawer{overflow-y:auto}#items{min-height:130px}#who{display:grid;gap:8px}#who input{width:100%;font:16px "DM Sans",sans-serif;padding:10px 14px;border:2px solid #7a102955;border-radius:12px}
+.ing{align-self:flex-start;text-decoration:underline;color:var(--red);font-size:.85rem}#drawer{overflow-y:auto}#items{min-height:130px}#who{display:grid;gap:8px}#code,#who input{width:100%;font:16px "DM Sans",sans-serif;padding:10px 14px;border:2px solid #7a102955;border-radius:12px}
 #ring{isolation:isolate}
 :root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}nav{height:calc(60px + env(safe-area-inset-top,0px));padding-top:env(safe-area-inset-top,0px)}#links{top:calc(60px + env(safe-area-inset-top,0px))}#tabs{top:calc(60px + env(safe-area-inset-top,0px))}#toast{top:calc(68px + env(safe-area-inset-top,0px))}#wa{bottom:calc(16px + env(safe-area-inset-bottom,0px))}.has #wa{bottom:calc(84px + env(safe-area-inset-bottom,0px))}#bar{bottom:calc(12px + env(safe-area-inset-bottom,0px))}#drawer{padding-top:calc(20px + env(safe-area-inset-top,0px));padding-bottom:calc(20px + env(safe-area-inset-bottom,0px))}
 </style></head><body>
@@ -75,7 +75,7 @@ dialog .big{width:60%;margin:8px auto}dialog ul{margin:10px 0 12px 20px}
 <button class="ico" id="burger" aria-label="Menu">☰</button></nav>
 <main><section id="home">
 <svg class="rib" viewBox="0 0 1000 500" preserveAspectRatio="none" aria-hidden="true" style="opacity:.4"><use href="#r"/></svg>
-<div><h1>Eat better. Feel better. Live better.</h1><p class="lead">Fresh protein meals, bowls and shakes. Order on WhatsApp.</p>
+<div><p style="display:inline-block;background:#FFB22E;color:#33151A;border-radius:12px;padding:6px 14px;margin-bottom:12px;font-weight:600">Flat 10% off on every order. Use code NOURA10</p><h1>Eat better. Feel better. Live better.</h1><p class="lead">Fresh protein meals, bowls and shakes. Order on WhatsApp.</p>
 <div class="row"><a class="btn gold" href="#menu" data-cat="-1">View full menu</a></div></div>
 <div id="hero"><div id="ring"></div><div id="front"></div></div></section>
 <section id="menu"><h2>Our full menu</h2><div id="tabs"></div><div id="filters"></div><div id="list"></div></section>
@@ -114,7 +114,7 @@ dialog .big{width:60%;margin:8px auto}dialog ul{margin:10px 0 12px 20px}
 <a id="wa" class="wa-link" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp" title="Chat with us on WhatsApp"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.5.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2023 Fonticons, Inc. --><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg></a>
 <button id="bar"></button>
 <aside id="drawer" aria-label="Your cart" inert><div class="head"><h3>Your cart</h3><button class="ico" id="close" aria-label="Close cart">✕</button></div><div id="items"></div>
-<div class="head"><span>Grand total</span><b class="num" id="total"></b></div><div id="who"><input id="nm" placeholder="Your name" aria-label="Your name" autocomplete="name" maxlength="60"><input id="flat" placeholder="Flat number" aria-label="Flat number" maxlength="30"></div><a class="btn" id="order" target="_blank" rel="noopener">Proceed to order</a><small>You’ll press Send in WhatsApp to place your order.</small></aside>
+<div id="cp"><div style="display:flex;gap:8px"><input id="code" placeholder="Coupon code: NOURA10" aria-label="Coupon code" maxlength="20" autocapitalize="characters"><button class="btn" id="apply">Apply</button></div><small id="cpmsg" aria-live="polite"></small></div><div id="sum"></div><div class="head"><span>Total to pay</span><b class="num" id="total"></b></div><div id="who"><input id="nm" placeholder="Your name" aria-label="Your name" autocomplete="name" maxlength="60"><input id="flat" placeholder="Flat number" aria-label="Flat number" maxlength="30"></div><a class="btn" id="order" target="_blank" rel="noopener">Proceed to order</a><small>You’ll press Send in WhatsApp to place your order.</small></aside>
 <dialog id="detail"></dialog><div id="toast" role="status"></div>
 <script>
 // EDIT HERE: brand name, and photos by menu number 1–10, e.g. {1:"paneer.jpg"}
@@ -125,23 +125,23 @@ const CATS=[
 ["Signature Shakes","Blend in some goodness.","Smooth, satisfying shakes made with carefully selected ingredients and high-protein milk. A delicious way to bring more nourishment into your day.","","#5a4716"]];
 // [category, name, price, protein, art, ingredients, description]
 const P=[
-[0,"Power Paneer Cheese Sandwich",129,26,"","High-Protein Bread|Milky Mist High-Protein Paneer|Amul Cheese Slice|Fresh Onion|Capsicum|Signature Seasoning","Experience a satisfying combination of Milky Mist high-protein paneer and creamy Amul cheese, layered with fresh onion and capsicum inside high-protein bread. Grilled to bring together a rich, savoury flavour and a protein-packed bite."],
-[0,"Cheesy Protein Omelette",99,18,"","Fresh Eggs|Amul Cheese Slice|Fresh Onion|Green Chilli|Signature Seasoning","Freshly prepared eggs meet creamy Amul cheese, complemented by onion and green chilli. A deliciously satisfying, protein-rich option for a strong start or a nourishing break."],
+[0,"Power Paneer Cheese Sandwich",149,26,"","High-Protein Bread|Milky Mist High-Protein Paneer|Amul Cheese Slice|Fresh Onion|Capsicum|Signature Seasoning","Experience a satisfying combination of Milky Mist high-protein paneer and creamy Amul cheese, layered with fresh onion and capsicum inside high-protein bread. Grilled to bring together a rich, savoury flavour and a protein-packed bite."],
+[0,"Cheesy Protein Omelette",109,18,"","Fresh Eggs|Amul Cheese Slice|Fresh Onion|Green Chilli|Signature Seasoning","Freshly prepared eggs meet creamy Amul cheese, complemented by onion and green chilli. A deliciously satisfying, protein-rich option for a strong start or a nourishing break."],
 [0,"Power Bread Omelette",99,20,"","Fresh Eggs|High-Protein Bread|Fresh Onion|Green Chilli|Signature Seasoning","A wholesome combination of freshly prepared eggs and high-protein bread, complemented by onion and green chilli. A balanced, satisfying option made for everyday energy."],
-[0,"Cheesy Bread Omelette",109,24,"","Fresh Eggs|High-Protein Bread|Amul Cheese Slice|Fresh Onion|Green Chilli|Signature Seasoning","Fluffy, freshly prepared eggs paired with high-protein bread and creamy Amul cheese. A richer take on a classic combination, bringing together satisfying flavour and protein in every serving."],
-[1,"Apple Nutty High-Protein Muesli Bowl",139,18,"","High-Protein Muesli|Fresh Apple|Premium Mixed Nuts|Pumpkin Seeds|Watermelon Seeds|Milk|Honey","A wholesome combination of high-protein muesli, fresh apple, premium nuts and dry fruits, pumpkin and watermelon seeds, and milk, finished with a touch of honey. A deliciously nourishing bowl with a satisfying crunch."],
-[1,"Strawberry Crunch High-Protein Muesli Bowl",149,18,"","High-Protein Muesli|Fresh Strawberries|Premium Mixed Nuts|Pumpkin Seeds|Watermelon Seeds|Milk|Honey","High-protein muesli meets fresh strawberries, premium nuts and dry fruits, pumpkin and watermelon seeds, and milk. Finished with a touch of honey, this bowl brings together fruity freshness and satisfying texture."],
-[1,"Ultimate Fibre & Fruit Muesli Bowl",169,20,"","High-Protein Muesli|Fresh Apple|Fresh Strawberries|Chia Seeds|Premium Mixed Nuts|Pumpkin Seeds|Watermelon Seeds|Milk|Honey","An abundant combination of high-protein muesli, apple, strawberries, chia seeds, premium nuts and dry fruits, pumpkin and watermelon seeds, and milk. A thoughtfully assembled bowl bringing together fruit, fibre, texture and protein."],
-[1,"Paneer Chickpea Power Bowl",109,20,"","Milky Mist High-Protein Paneer|Cooked Chickpeas|Fresh Cucumber|Fresh Tomato|Fresh Onion|Capsicum|Seasoned Base","A savoury, protein-rich bowl combining chickpeas and Milky Mist high-protein paneer with fresh cucumber, tomato and onion. A refreshing combination of wholesome ingredients and satisfying nutrition."],
-[2,"Banana Nutty Shake",89,15,"","Fresh Banana|High-Protein Milk|Premium Mixed Nuts","Ripe banana blended with high-protein milk and a premium selection of nuts. Naturally smooth, deliciously rich and thoughtfully crafted for a satisfying everyday shake."],
-[2,"Banana Peanut Butter Power Shake",99,20,"","Fresh Banana|High-Protein Milk|MyFitness Peanut Butter|Premium Mixed Nuts","A rich blend of ripe banana, MyFitness peanut butter, high-protein milk and mixed nuts. Smooth, creamy and packed with flavour, this shake brings together satisfying ingredients and protein in every sip."]];
+[0,"Cheesy Bread Omelette",119,24,"","Fresh Eggs|High-Protein Bread|Amul Cheese Slice|Fresh Onion|Green Chilli|Signature Seasoning","Fluffy, freshly prepared eggs paired with high-protein bread and creamy Amul cheese. A richer take on a classic combination, bringing together satisfying flavour and protein in every serving."],
+[1,"Apple Nutty High-Protein Muesli Bowl",159,18,"","High-Protein Muesli|Fresh Apple|Premium Mixed Nuts|Pumpkin Seeds|Watermelon Seeds|Milk|Honey","A wholesome combination of high-protein muesli, fresh apple, premium nuts and dry fruits, pumpkin and watermelon seeds, and milk, finished with a touch of honey. A deliciously nourishing bowl with a satisfying crunch."],
+[1,"Strawberry Crunch High-Protein Muesli Bowl",169,18,"","High-Protein Muesli|Fresh Strawberries|Premium Mixed Nuts|Pumpkin Seeds|Watermelon Seeds|Milk|Honey","High-protein muesli meets fresh strawberries, premium nuts and dry fruits, pumpkin and watermelon seeds, and milk. Finished with a touch of honey, this bowl brings together fruity freshness and satisfying texture."],
+[1,"Ultimate Fibre & Fruit Muesli Bowl",199,20,"","High-Protein Muesli|Fresh Apple|Fresh Strawberries|Chia Seeds|Premium Mixed Nuts|Pumpkin Seeds|Watermelon Seeds|Milk|Honey","An abundant combination of high-protein muesli, apple, strawberries, chia seeds, premium nuts and dry fruits, pumpkin and watermelon seeds, and milk. A thoughtfully assembled bowl bringing together fruit, fibre, texture and protein."],
+[1,"Paneer Chickpea Power Bowl",129,20,"","Milky Mist High-Protein Paneer|Cooked Chickpeas|Fresh Cucumber|Fresh Tomato|Fresh Onion|Capsicum|Seasoned Base","A savoury, protein-rich bowl combining chickpeas and Milky Mist high-protein paneer with fresh cucumber, tomato and onion. A refreshing combination of wholesome ingredients and satisfying nutrition."],
+[2,"Banana Nutty Shake",99,15,"","Fresh Banana|High-Protein Milk|Premium Mixed Nuts","Ripe banana blended with high-protein milk and a premium selection of nuts. Naturally smooth, deliciously rich and thoughtfully crafted for a satisfying everyday shake."],
+[2,"Banana Peanut Butter Power Shake",109,20,"","Fresh Banana|High-Protein Milk|MyFitness Peanut Butter|Premium Mixed Nuts","A rich blend of ripe banana, MyFitness peanut butter, high-protein milk and mixed nuts. Smooth, creamy and packed with flavour, this shake brings together satisfying ingredients and protein in every sip."]];
 
 const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
 const calm=matchMedia("(prefers-reduced-motion:reduce)").matches;
 const COL=["#C8102E","#F0587A","#FFB22E"],type=i=>i>0&&i<4?"Egg":"Veg";
 const plate=i=>`<span class="plate" style="--c:${COL[P[i][0]]}">${PHOTOS[+i+1]?`<img src="${PHOTOS[+i+1]}" alt="${P[i][1]}">`:`<em>${P[i][1]}</em>`}</span>`;
 const qty=i=>`<span class="qty"><button data-q="${i},-1" aria-label="Decrease">−</button>${cart[i]}<button data-q="${i},1" aria-label="Increase">+</button></span>`;
-let cart={},cat=-1,filter="All",dq=1,di=0;
+const CODE="NOURA10";let cart={},cat=-1,filter="All",dq=1,di=0,coupon=false;try{coupon=localStorage.getItem("coupon")==CODE}catch(e){}
 try{const c=JSON.parse(localStorage.getItem("cart"))||{};for(const k in c)if(P[k]&&c[k]>0)cart[k]=Math.min(99,Math.floor(c[k]))}catch(e){}
 function toast(t){const e=$("#toast");e.textContent=t;e.classList.add("show");clearTimeout(e.t);e.t=setTimeout(()=>e.classList.remove("show"),2400)}
 function set(i,q){q>0?cart[i]=Math.min(99,q):delete cart[i];try{localStorage.setItem("cart",JSON.stringify(cart))}catch(e){}render()}
@@ -150,7 +150,7 @@ function add(i,q,from){fly(i,from);set(i,(cart[i]||0)+q);toast(P[i][1]+" added t
 function message(){
  let n=0,t=0;
  const lines=Object.keys(cart).map((i,k)=>{const[,name,price,pr]=P[i],q=cart[i];n+=q;t+=price*q;return `${k+1}. ${name}\n    Quantity: ${q}\n    Price: ₹${price} × ${q} = ₹${price*q}\n    Protein: ${pr}g per serving`});
- return `Hello! I would like to place an order.\n\nName: ${$("#nm").value.trim()}\nFlat Number: ${$("#flat").value.trim()}\n\nMY ORDER\n\n${lines.join("\n")}\n\n⸻\n\nORDER SUMMARY\n\nTotal Items: ${n}\nTotal Amount: ₹${t}\n\nPlease confirm my order.\n\nThank you!`}
+ return `Hello! I would like to place an order.\n\nName: ${$("#nm").value.trim()}\nFlat Number: ${$("#flat").value.trim()}\n\nMY ORDER\n\n${lines.join("\n")}\n\n⸻\n\nORDER SUMMARY\n\nTotal Items: ${n}\n${coupon?`Subtotal: ₹${t}\nCoupon ${CODE} (10% off): -₹${Math.round(t/10)}\n`:""}Total Amount: ₹${coupon?t-Math.round(t/10):t}\n\nPlease confirm my order.\n\nThank you!`}
 
 function list(){
  const ok=i=>filter=="All"||(filter=="20g+ protein"?P[i][3]>=20:type(i)==filter);
@@ -159,8 +159,8 @@ function list(){
  $$("#tabs .chip").forEach(b=>b.setAttribute("aria-pressed",b.dataset.cat==cat));$$("#filters .chip").forEach(b=>b.setAttribute("aria-pressed",b.dataset.f==filter))}
 function render(){
  const ids=Object.keys(cart),n=ids.reduce((a,i)=>a+cart[i],0),t=ids.reduce((a,i)=>a+cart[i]*P[i][2],0);
- $("#count").textContent=n;$("#total").textContent="₹"+t;document.body.classList.toggle("has",n>0);
- $("#bar").innerHTML=`<span>${n} item${n>1?"s":""}, ₹${t}</span><span>View cart</span>`;
+ $("#count").textContent=n;const off=coupon?Math.round(t/10):0;$("#total").textContent="₹"+(t-off);$("#sum").innerHTML=off?`Subtotal ₹${t}<br><b>Coupon ${CODE}: −₹${off}</b>`:"";$("#cp").style.display=n?"":"none";document.body.classList.toggle("has",n>0);
+ $("#bar").innerHTML=`<span>${n} item${n>1?"s":""}, ₹${t-off}</span><span>View cart</span>`;
  $("#items").innerHTML=ids.map(i=>`<div class="item"><span class="thumb">${plate(i)}</span><div><b>${P[i][1]}</b><br>${P[i][3]}g protein, ₹${P[i][2]} each<br>${qty(i)}<br>Subtotal ₹${P[i][2]*cart[i]} <button data-q="${i},-99" style="text-decoration:underline">Remove</button></div></div>`).join("")||`<p>Your cart is empty. Add a dish from the menu.</p>`;
  const o=$("#order");o.style.display=n?"":"none";$("#who").style.display=n?"":"none";o.href=`https://wa.me/${PHONE}?text=${encodeURIComponent(message())}`;list()}
 function open(i){di=i;dq=1;const p=P[i];$("#detail").innerHTML=`<div class="head"><b>${p[3]}g protein, ${type(i)}</b><button class="ico" data-x aria-label="Close">✕</button></div><div class="big">${plate(i)}</div><h3>${p[1]}</h3><p>${p[6]}</p><b>Ingredients</b><ul>${p[5].split("|").map(x=>`<li>${x}</li>`).join("")}</ul><div class="meta">₹${p[2]}<span class="qty"><button data-d="-1">−</button><span id="dq">1</span><button data-d="1">+</button></span></div><div class="row"><button class="btn" data-da style="width:100%">Add to cart</button></div>`;$("#detail").showModal()}
@@ -198,11 +198,12 @@ document.addEventListener("click",e=>{
  if("da"in d){$("#detail").close();add(di,dq)}
  if("x"in d)$("#detail").close();
  if(t.id=="cartBtn"||t.id=="bar")drawer(true);
+ if(t.id=="apply"){coupon=$("#code").value.trim().toUpperCase()==CODE;try{localStorage.setItem("coupon",coupon?CODE:"")}catch(e){}$("#cpmsg").textContent=coupon?"Coupon applied: 10% off":"That code isn’t valid. Try "+CODE;render()}
  if(t.id=="close")drawer(false);
  if(t.id=="order"){const m=["#nm","#flat"].map($).find(x=>!x.value.trim());if(m){e.preventDefault();m.focus();toast("Please enter your name and flat number.")}else toast("Your message is ready. Press Send in WhatsApp.")}
  $("#links").classList.toggle("open",t.id=="burger"&&!$("#links").classList.contains("open"))});
-addEventListener("keydown",e=>{if(e.key=="Escape")drawer(false)});
+addEventListener("keydown",e=>{if(e.key=="Escape")drawer(false);if(e.key=="Enter"&&e.target.id=="code")$("#apply").click()});
 addEventListener("scroll",()=>{if(!calm)$$(".rib").forEach((r,k)=>r.style.setProperty("--y",Math.sin(scrollY/500+k*2)*40+"px"))},{passive:true});
 ["#nm","#flat"].forEach(s=>{const x=$(s);try{x.value=localStorage.getItem(s)||""}catch(e){}x.addEventListener("input",()=>{try{localStorage.setItem(s,x.value)}catch(e){}$("#order").href=`https://wa.me/${PHONE}?text=${encodeURIComponent(message())}`})});
-render();spin();
+render();spin();if(coupon){$("#code").value=CODE;$("#cpmsg").textContent="Coupon applied: 10% off"}
 </script></body></html>
